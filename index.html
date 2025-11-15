@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>لعبة مطابقة الحيوانات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1 class="title">لعبة مطابقة الحيوانات</h1>
+
+  <div id="moves">الحركات: <span id="moves-count">0</span></div>
+
+  <div id="game-board" class="board"></div>
+
+  <div id="message"></div>
+
+  <!-- أصوات الواجهة -->
+  <audio id="sound-win" src="assets/sounds/win.(MP3).mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+const audioCache = {};
+animals.forEach(a => {
+  const audio = new Audio(a.sound);
+  audioCache[a.id] = audio;
+});
+audioCache[item.id].play();

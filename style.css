@@ -1,0 +1,51 @@
+body {
+  background: #fff8e6;
+  font-family: "Cairo", sans-serif;
+  text-align: center;
+  direction: rtl;
+}
+
+.title {
+  font-size: 28px;
+  color: #ff7b00;
+}
+
+.board {
+  width: 90%;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: #ffd27f;
+  border-radius: 14px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform .3s;
+}
+
+.card img {
+  width: 80%;
+  height: auto;
+}
+
+.card.flipped {
+  background: #fff;
+}
+
+.card.matched {
+  background: #90ee90;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+}
